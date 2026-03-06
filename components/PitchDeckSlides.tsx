@@ -44,11 +44,11 @@ const PitchDeckSlides: React.FC = () => {
             {/* Gap 3 */}
             <div className="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:border-red-200 transition-colors flex flex-col">
               <div className="flex items-center justify-between mb-4">
-                <h3 className="font-bold text-lg text-gray-800">消費缺口 (Spending)</h3>
+                <h3 className="font-bold text-lg text-gray-800">消費缺口 (Spending Gap)</h3>
                 <span className="text-xs font-bold bg-gray-200 text-gray-600 px-2 py-1 rounded">Demand</span>
               </div>
               <p className="text-sm text-gray-600 leading-relaxed flex-1">
-                台灣高淨值資產人士 (HNWI) 密度極高，卻缺乏頂級招待場景。預算大量流向新加坡 F1 或日本鈴鹿，而非留在台灣。
+                台灣 HNWI (高淨值人士) 密度亞洲前三，但頂級休閒支出外流嚴重。MotiVibes 的終極目標是建立「在地的高奢體驗網」，攔截這波流向海外 (如新加坡 F1) 的 Premium Spending。
               </p>
             </div>
           </div>

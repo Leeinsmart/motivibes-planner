@@ -120,12 +120,12 @@ const CashFlowStatement: React.FC<CashFlowProps> = ({ data }) => {
     // Dynamic Text Logic
     const getStatusMessage = () => {
         if (!isSafe) {
-            return '2027 年出現資金缺口 (赤字)。請務必開啟上方「增資策略」或「極限談判」開關來填補現金流。';
+            return '即將面臨「死亡之谷 (Death Valley)」資金缺口。請務必啟動上方「增資策略」或「過橋貸款 (Bridge Loan)」機制。';
         }
         if (highCapitalMode) {
-            return '已啟用「增資策略」與 30/70 分期付款。資金水位非常充裕 (Healthy)，足以應對任何突發狀況。';
+            return '已啟動「增資防禦 (Series A Boost)」。我們成功跨越了 2027 年的死亡之谷，流動性水位非常充裕 (Healthy)，具備極佳的抗衝擊能力。';
         }
-        return '目前現金流為正。得益於授權金分期 (30%訂金) 策略，即使不額外增資，公司也能勉強度過籌備期，但建議開啟增資以策安全。';
+        return '目前現金流勉強為正。2027~2028 是資本支出高峰的「死亡之谷」。在沒有外部資金挹注下，流動性風險 (Liquidity Risk) 極高，強烈建議啟動 A 輪增資 (Series A)。';
     };
 
     return (
@@ -301,11 +301,11 @@ const CashFlowStatement: React.FC<CashFlowProps> = ({ data }) => {
                 <div className="flex items-start space-x-3">
                     <SlidersHorizontal className="w-5 h-5 text-gray-400 mt-1" />
                     <div className="text-xs text-gray-500">
-                        <strong>財務長建議：</strong>
+                        <strong>財務長觀點 (CFO Insights)：</strong>
                         <ul className="list-disc list-inside mt-1 space-y-1">
-                            <li><strong>支付結構：</strong>已採用國際標準 <strong>30% 訂金 (前一年) + 70% 尾款 (當年)</strong> 模式。</li>
-                            <li><strong>2027 支出詳解：</strong> P&L 的 2000 萬是技術規費(Technical)，現金流的 3360 萬是 2028 商業權利金(Commercial) 的訂金。兩者用途不同。</li>
-                            <li>建議同時開啟<strong>「增資策略」</strong>，以確保現金流在任何突發狀況下皆保持安全水位。</li>
+                            <li><strong>跨越死亡之谷：</strong>2027 至 2028 上半年是專案的「死亡之谷」，前期場佈與藝人預付款將大幅抽乾現金流。</li>
+                            <li><strong>流動性防禦方案：</strong>若無法依賴「極限談判」(延後付款)，我們必須啟動 A 輪增資或過橋貸款 (Bridge Loan) 來吸收短期的負現金流波動。</li>
+                            <li><strong>估值槓桿：</strong>在 2027 演唱會成功後，我們將獲得前所未有的議價籌碼，應趁勢展開增資以最大化公司估值。</li>
                         </ul>
                     </div>
                 </div>

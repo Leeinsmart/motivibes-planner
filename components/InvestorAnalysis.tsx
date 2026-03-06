@@ -268,6 +268,57 @@ const InvestorAnalysis: React.FC = () => {
                     </div>
                 </div>
             </div>
+
+            {/* PART 4: EXIT STRATEGY (TERMINAL VALUE) */}
+            <div className="bg-gradient-to-r from-indigo-900 to-purple-900 shadow-xl rounded-2xl overflow-hidden border border-indigo-800 mt-8 mb-4">
+                <div className="px-6 py-5 border-b border-indigo-800 flex items-center justify-between">
+                    <div className="flex items-center">
+                        <Milestone className="h-6 w-6 text-indigo-400 mr-3" />
+                        <div>
+                            <h3 className="text-lg font-bold text-white">終值與出場策略 (Exit Strategy & Terminal Value)</h3>
+                            <p className="text-xs text-indigo-200">2030 年後的終局思維：誰會買下這個「印鈔機」？</p>
+                        </div>
+                    </div>
+                </div>
+                <div className="p-6">
+                    <p className="text-sm text-indigo-100 mb-6 leading-relaxed max-w-4xl">
+                        MotiVibes 不只是一間辦活動的公司，而是一個<strong>「國際級 Sportainment 平台」</strong>。當 2030 年賽事與學院營收穩定，且現金流健康時，我們具備高度的併購與上市價值。
+                    </p>
+
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div className="bg-indigo-950/50 p-5 rounded-xl border border-indigo-700/50 hover:bg-indigo-900/50 transition-colors">
+                            <h4 className="font-bold text-white mb-2 flex items-center">
+                                <span className="bg-purple-500 text-white text-xs px-2 py-0.5 rounded mr-2">Exit 1</span>
+                                全球體育集團併購
+                            </h4>
+                            <p className="text-xs text-indigo-200">
+                                <strong>潛在買家：</strong> Liberty Media, Endeavor 等巨頭。<br />
+                                <strong>收購動機：</strong> 他們擁有全球 IP (F1, UFC)，亟需亞洲區強勢的在地執行與變現渠道。MotiVibes 將成為他們佈局亞太的完美橋頭堡。
+                            </p>
+                        </div>
+                        <div className="bg-indigo-950/50 p-5 rounded-xl border border-indigo-700/50 hover:bg-indigo-900/50 transition-colors">
+                            <h4 className="font-bold text-white mb-2 flex items-center">
+                                <span className="bg-blue-500 text-white text-xs px-2 py-0.5 rounded mr-2">Exit 2</span>
+                                台灣本土財團入主
+                            </h4>
+                            <p className="text-xs text-indigo-200">
+                                <strong>潛在買家：</strong> 金控集團、大型地產開發商。<br />
+                                <strong>收購動機：</strong> 需要頂級休閒娛樂資產來豐富其生態圈 (如大巨蛋經營權擁有者、或想發展頂級會員俱樂部的大企業)。
+                            </p>
+                        </div>
+                        <div className="bg-indigo-950/50 p-5 rounded-xl border border-indigo-700/50 hover:bg-indigo-900/50 transition-colors">
+                            <h4 className="font-bold text-white mb-2 flex items-center">
+                                <span className="bg-emerald-500 text-white text-xs px-2 py-0.5 rounded mr-2">Exit 3</span>
+                                獨立 IPO 上市
+                            </h4>
+                            <p className="text-xs text-indigo-200">
+                                <strong>板塊定位：</strong> 台灣創新板或海外掛牌。<br />
+                                <strong>市場亮點：</strong> 成為第一家以「高端娛樂體驗」與「ESG 賽車」雙核心驅動的上市標的，享有極高的本益比 (P/E Ratio) 溢價。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     );
 };
