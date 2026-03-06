@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Motivibes Financial Projection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Import html2pdf.js for direct PDF generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              electric: {
+                50: '#f0f9ff',
+                100: '#e0f2fe',
+                400: '#38bdf8',
+                500: '#0ea5e9',
+                600: '#0284c7',
+                900: '#0c4a6e',
+              },
+              racing: {
+                black: '#1a1a1a',
+                red: '#ef4444',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* SHARED PRINT & PDF EXPORT STYLES */
+      @media print, .pdf-mode {
+        body {
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+          background-color: white !important;
+          color: black !important;
+        }
+
+        /* --- UI HIDING --- */
+        .no-print, 
+        header button, 
+        .fixed, /* Hide all fixed elements like Navigation Dock */
+        .sticky, /* Hide sticky behaviors as they mess up canvas capture */
+        button { 
+          display: none !important; 
+        }
+
+        /* --- LAYOUT FIXES --- */
+        /* Force full width and disable internal scrolling */
+        .max-w-7xl {
+          max-width: 100% !important;
+          padding: 0 20px !important;
+          margin: 0 !important;
+          width: 100% !important;
+        }
+
+        .overflow-x-auto, .overflow-y-auto {
+          overflow: visible !important;
+          display: block !important;
+          width: 100% !important;
+          height: auto !important;
+          max-height: none !important;
+        }
+
+        /* Disable Grid gaps that might cause overflow */
+        .gap-6 {
+          gap: 1.5rem !important; /* Ensure consistent gap */
+        }
+
+        /* --- TEXT & VISUAL CLEANUP --- */
+        * {
+          text-shadow: none !important;
+          box-shadow: none !important; /* Remove shadows to prevent render artifacts */
+        }
+
+        /* --- POSITIONING RESET --- */
+        /* CRITICAL: Sticky headers cause overlapping in html2canvas. Reset them. */
+        .sticky, .fixed {
+          position: static !important;
+        }
+        
+        /* Specific fix for table headers and first columns that were sticky */
+        th, td {
+          position: static !important; 
+          border-color: #e5e7eb !important; /* Ensure borders are visible */
+        }
+
+        /* --- COMPONENT PROTECTION --- */
+        /* Avoid breaking inside cards and charts */
+        .bg-white.shadow-xl, 
+        .bg-white.rounded-2xl,
+        .pdf-avoid-break {
+          page-break-inside: avoid !important;
+          break-inside: avoid !important;
+          margin-bottom: 24px !important;
+          border: 1px solid #e5e7eb !important; /* Add border since shadows are removed */
+        }
+
+        /* Force page breaks before major sections */
+        .pdf-page-break {
+          break-before: page !important;
+          page-break-before: always !important;
+          height: 0;
+          margin: 0;
+          border: none;
+        }
+
+        /* Header Protection */
+        .pdf-header-group {
+          page-break-inside: avoid !important;
+          break-inside: avoid !important;
+          page-break-after: avoid !important;
+          break-after: avoid !important;
+          margin-bottom: 20px !important;
+        }
+
+        /* Chart Sizing */
+        .h-64, .h-80, .h-96 {
+          height: auto !important;
+          min-height: 300px !important;
+        }
+
+        /* PDF SPECIFIC CONTAINER SETTINGS */
+        .pdf-mode {
+          /* 
+             Set a wider fixed width (1400px) to allow tables to expand horizontally 
+             without wrapping or cutting off. The PDF generator will scale this down to fit A4.
+          */
+          width: 1400px !important; 
+          font-size: 11px !important; 
+          margin: 0 auto !important;
+        }
+        
+        /* Adjust header for flat view */
+        header {
+          position: static !important;
+          border-bottom: 2px solid #0ea5e9 !important;
+          margin-bottom: 20px;
+          padding-bottom: 10px !important;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.4.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-50 text-gray-900 font-sans antialiased">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
